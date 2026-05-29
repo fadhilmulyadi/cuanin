@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Dark theme backgrounds -->
+    <color name="bg_primary">#0A0A0F</color>
+    <color name="bg_card">#12121A</color>
+    <color name="bg_elevated">#1C1C28</color>
+
+    <!-- Accent colors (same for both themes) -->
+    <color name="accent_violet">#6C63FF</color>
+    <color name="accent_teal">#00D4AA</color>
+    <color name="accent_red">#FF5252</color>
+    <color name="accent_gold">#FFB547</color>
+
+    <!-- Dark theme text -->
+    <color name="text_primary_dark">#F0F0F5</color>
+    <color name="text_secondary_dark">#8888A0</color>
+    <color name="text_muted_dark">#44445A</color>
+
+    <!-- Light theme backgrounds -->
+    <color name="bg_primary_light">#F5F5FA</color>
+    <color name="bg_card_light">#FFFFFF</color>
+    <color name="bg_elevated_light">#EEEEFC</color>
+    <color name="text_primary_light">#0A0A1A</color>
+    <color name="text_secondary_light">#666688</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#6C63FF</color>
+    <color name="gradient_end">#00D4AA</color>
+
+    <!-- Transparent border (6% white) -->
+    <color name="border_subtle">#0FFFFFFF</color>
 </resources>

@@ -1,3 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Cuanin</string>
+    <string name="tagline">Kendalikan Uangmu</string>
+    <string name="btn_mulai">Mulai Sekarang</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_next">Lanjut</string>
+    <string name="btn_skip">Lewati</string>
+    <string name="label_setup_name">Siapa namamu?</string>
+    <string name="hint_nama">Masukkan nama kamu</string>
+    <string name="label_buat_pin">Buat PIN 6 Digit</string>
+    <string name="label_konfirmasi_pin">Konfirmasi PIN</string>
+    <string name="label_masukkan_pin">Masukkan PIN</string>
+    <string name="label_pin_salah">PIN salah, coba lagi</string>
+    <string name="label_pin_tidak_cocok">PIN tidak cocok, ulangi</string>
+    <string name="btn_gunakan_biometrik">Gunakan Sidik Jari</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_transaction">Transaksi</string>
+    <string name="nav_portfolio">Portofolio</string>
+    <string name="nav_budget">Anggaran</string>
+    <string name="nav_profile">Profil</string>
+    <string name="add_transaction">Catat Transaksi</string>
+    <string name="no_data">Belum ada data</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="error_no_internet">Tidak ada koneksi internet</string>
 </resources>
