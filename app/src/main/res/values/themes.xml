@@ -1,9 +1,31 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Cuanin" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cuanin" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_violet</item>
+        <item name="colorPrimaryVariant">@color/accent_violet</item>
+        <item name="colorSecondary">@color/accent_teal</item>
+        <item name="colorSurface">@color/bg_card_light</item>
+        <item name="android:colorBackground">@color/bg_primary_light</item>
+        <item name="colorError">@color/accent_red</item>
+        <item name="android:statusBarColor">@color/bg_primary_light</item>
+        <item name="android:navigationBarColor">@color/bg_primary_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Cuanin.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Cuanin.LargeComponent</item>
     </style>
 
-    <style name="Theme.Cuanin" parent="Base.Theme.Cuanin" />
+    <style name="ShapeAppearance.Cuanin.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Cuanin.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="PinDot">
+        <item name="android:layout_width">16dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:background">@drawable/pin_dot_empty</item>
+    </style>
 </resources>
